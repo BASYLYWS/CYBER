@@ -1,0 +1,6 @@
+
+flask
+flask-jwt-extended
+flask-wtf
+flask-limiter
+gunicorn

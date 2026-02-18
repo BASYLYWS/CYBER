@@ -1,0 +1,11 @@
+
+<h3>Welcome {{ user }}</h3>
+<p>Role: {{ role }}</p>
+{% if role == 'admin' %}
+<a href="/admin">Admin Panel</a><br>
+{% endif %}
+<a href="/logout">Logout</a>
+{% if token %}
+<p>JWT Token:</p>
+<textarea rows="4" cols="40">{{ token }}</textarea>
+{% endif %}
